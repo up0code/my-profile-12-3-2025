@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-alex",
+      "description": "Avatar for user Alex",
+      "imageUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&h=150&fit=crop&crop=face",
+      "imageHint": "male portrait"
+    },
+    {
+      "id": "user-sara",
+      "description": "Avatar for user Sara",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face",
+      "imageHint": "female portrait"
+    },
+    {
+      "id": "user-mike",
+      "description": "Avatar for user Mike",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user-new",
+      "description": "Default avatar for a new user",
+      "imageUrl": "https://images.unsplash.com/photo-1646843042925-bd5a54cd48b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMHBlcnNvbnxlbnwwfHx8fDE3NjMzMDY1Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract person"
+    },
+    {
+      "id": "video-thumb-1",
+      "description": "Thumbnail for first sample video",
+      "imageUrl": "https://images.unsplash.com/photo-1588405751085-2ee36bb4f3cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxqb3lyaWRlJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2MzM2OTkzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "joyride landscape"
+    },
+    {
+      "id": "video-thumb-2",
+      "description": "Thumbnail for second sample video",
+      "imageUrl": "https://images.unsplash.com/photo-1660060659941-7c634cea8ccd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmaXJlJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2MzM2OTkzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fire landscape"
+    },
+    {
+      "id": "new-post-thumb",
+      "description": "Generic thumbnail for a new video post",
+      "imageUrl": "https://images.unsplash.com/photo-1723119579732-63864206a88a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMG1vdGlvbnxlbnwwfHx8fDE3NjMzMTEzMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract motion"
+    }
+  ]
+}
